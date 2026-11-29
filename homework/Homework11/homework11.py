@@ -38,9 +38,7 @@ else:
 
 # 6.
 number = int(input("Enter number> "))
-num1 = number % 3
-num2 = number % 5
-if num1 == 0 and num2 == 0:
+if number % 3 == 0 and number % 5 == 0:
     print("Special number")
 else:
     print("Regular number")

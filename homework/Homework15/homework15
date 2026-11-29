@@ -1,0 +1,39 @@
+# 1.
+# while loop იმეორებს კოდის ბლოკს მანამ, სანამ მითითებული პირობა ჭეშმარიტია.
+# ყოველი გამეორების წინ პირობა თავიდან მოწმდება.
+# როგორც კი პირობა მცდარი გახდება, ციკლი სრულდება.
+
+# 2.
+name = input("Enter name> ")
+number = int(input("Enter number> "))
+while number > 0:
+    print(name)
+    number = number - 1
+
+
+# 3.
+num = int(input("Enter number> "))
+while num >= 1:
+    print(num)
+    num = num - 1
+
+
+# 4.
+num1 = int(input("Enter number> "))
+x = 1
+while x <= 10 and x > 0:
+    print(f"{num1} x {x} = {num * x}")
+    x = x + 1
+
+# 5.
+ticket = 50
+while ticket > 0:
+    print(f"Tickets left: {ticket}")
+    buy = int(input("How many will you buy> "))
+    if buy < 1 and buy > 5:
+        print(" you can buy from 1 to 5 tickets")
+    elif buy > ticket:
+        print("Not enought tickets")
+    else:
+        ticket = ticket - buy
+    print(f"You bought {buy}. There is {ticket} left")
