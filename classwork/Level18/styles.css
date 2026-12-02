@@ -1,0 +1,40 @@
+/* 
+selector (p, div, selection) { {expected
+    color: purple
+    font-size:16px { expected
+
+
+} at-rule or selected expected
+
+
+irchev {}  */
+
+
+body {
+    color: black;
+    background-color: white;
+    font-size: 16px;
+    font-family: cursive;
+    box-shadow: green;
+}
+
+/* impact font*/
+/* body წვდება ყველას */
+/* შეგიძლია დაწერო rgb და ნომერი */
+
+#second {
+    color: aqua
+}
+
+/* id selector */
+
+
+
+.lomi {
+    color: greenyellow;
+}
+
+/* class selector */
+
+
+/* * moqmedebs yvelaperze */

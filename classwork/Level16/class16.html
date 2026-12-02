@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <!-- input,lable, button  -->
+    <!-- lable გვეუბნება რა ტიპისაა -->
+    <!-- გვაქვს text email password number color date datetime-local select -->
+    <form>
+        <lable for="email">email</lable>
+        <!-- მნიშვნელოვანია რომ კომპიუტერმა იცოდეს რომ ეს ლეიბლი კონკრეტულ input field-ს უკავშირდება, რათა მომხმარებელს გაუგებარი არ დარჩეს, რას ნიშნავს კონკრეტული. -->
+        <input type="email" placeholder="write email" id="email">
+        <!-- for ვიყენებტ რო დავაკავშიროთ -->
+        <!-- შეგიძლია პირდაპირ ლაბლეში ჩასვა -->
+        <button>submit</button>
+
+
+        <input type="email" aria-label="email" required>
+        <!-- required აკეტებს რომ აუქილებელია ჩაწერა -->
+
+
+        <label for="number">Number:</label>
+        <input type="number" id="number" min="1" max="10">
+
+
+        <select id="gender" required>
+            <option value="" disabled selected>Select Gender</option>
+            <option value="male">Male</option>
+            <option value="Female">Female</option>
+            <option value="other">Other</option>
+        </select>
+        <!-- value გვაქ რომ ჯავა სცრკრიპტი მიხვდეს რა აირჩიე -->
+        <!-- disable ამ დროს იკიტხება ტექსტი მაგრამ ვერ აიჩევ. და არ გამოჩნდება -->
+        <!-- selected ამ დროს თავიდავ ეს იქნება არჩეული. თუ disable და selected გამოიყენებ ერტად გამოჩნდეაბა-->
+
+
+        <!-- checkbox აქ რამდენიმეს ირჩევ -->
+        <!-- radio button აქ მარტო ერტ ირჩევ -->
+
+        <lable>
+            <input type="checkbox" value="newsletter" required>
+            subscribe to newsletter
+        </lable>
+
+        <lable>
+            <input type="radio" name="contact" value="email" required>
+            contact me by email
+        </lable>
+        <!-- radios აუცილებელია valiue -->
+        <lable>
+            <input type="radio" name="contact" value="phone" required>
+            contact me by phone
+        </lable>
+        <!-- უკავშირდება name-ით -->
+
+
+
+
+
+
+    </form>
+
+    <!-- ატრიბუტო რა არის? -->
+
+</body>
+
+</html>
