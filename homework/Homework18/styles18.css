@@ -1,0 +1,13 @@
+body {
+    background-color: rgb(170, 187, 135);
+}
+
+#first {
+    color: rgb(249, 233, 10);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.second {
+    color: rgb(249, 233, 10);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
