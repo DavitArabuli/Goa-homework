@@ -1,0 +1,11 @@
+p {
+    color: aliceblue;
+    background-color: blue;
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    /*nxolod blokze inlineze ara */
+    text-decoration: underline;
+    /*owerline, line-throught, whave, */
+    line-height: 1;
+}
